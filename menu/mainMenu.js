@@ -3,6 +3,7 @@ import { tanya, tanyaPesanan } from "../utils/askQuestion.js";
 import { cart } from "./cart.js";
 import fs from "fs";
 import path from "path";
+import { log } from "console";
 
 // const listMenu = {
 //   coffe: [
@@ -66,10 +67,12 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
 const filePath = path.join(__dirname, "..", "data", "data.json"); //keluar 1 folder
 const dataMenu = fs.readFileSync(filePath, "utf-8");
+// console.log(dataMenu);
+
 let listMenu = JSON.parse(dataMenu)[0];
 
 // daftar menu per kategori
-const daftarMenu = async (kategori)=>{
+const daftarMenu = async (kategori) => {
   console.clear();
   console.log("|========================================================|");
   console.log(
@@ -79,7 +82,7 @@ const daftarMenu = async (kategori)=>{
 
   const semuaMenu = listMenu[kategori];
 
-  semuaMenu.forEach((item, index)=>{
+  semuaMenu.forEach((item, index) => {
     console.log(
       `| ${index + 1}. ${item.nama.padEnd(32)}  Rp${item.harga.toLocaleString("id-ID").padEnd(16)}| `,
     );
@@ -111,7 +114,7 @@ const daftarMenu = async (kategori)=>{
   return await tanyaPesanan();
 };
 
-export const displayCategoryMenu = async ()=>{
+export const displayCategoryMenu = async () => {
   const categoryMenu = {
     1: "Coffee",
     2: "Non coffee",
@@ -135,8 +138,7 @@ export const displayCategoryMenu = async ()=>{
     console.log("|=================================|");
     console.log("|          KATEGORI MENU          |");
     console.log("|=================================|");
-    for (const [ key,
-val ] of Object.entries(categoryMenu)) {
+    for (const [key, val] of Object.entries(categoryMenu)) {
       console.log(`|${key}. ${val.padEnd(30)}|`);
     }
     console.log("|=================================|");
