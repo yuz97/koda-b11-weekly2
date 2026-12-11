@@ -1,7 +1,7 @@
 import { rl } from "../index.js";
 
 function tanya(pertanyaan) {
-  return new Promise((resolve, reject) => {
+  return new Promise((resolve, reject)=>{
     let success = true;
     if (!success) {
       rl.once("close", reject("input tidak valid"));
@@ -10,7 +10,7 @@ function tanya(pertanyaan) {
   });
 }
 
-const tanyaPesanan = async () => {
+const tanyaPesanan = async ()=>{
   while (true) {
     const value = await tanya(
       "apakah anda ingin pilih menu lain ? (Ya/Tidak) ",

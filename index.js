@@ -17,7 +17,7 @@ const option = {
   4: "Keluar",
 };
 
-const displayMenu = async () => {
+const displayMenu = async ()=>{
   while (true) {
     console.clear();
     console.log("|===================================|");
@@ -54,7 +54,7 @@ const displayMenu = async () => {
   }
 };
 
-const handleMenu = async () => {
+const handleMenu = async ()=>{
   try {
     await displayMenu();
   } catch (err) {

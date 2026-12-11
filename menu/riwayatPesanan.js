@@ -1,7 +1,7 @@
 import { tanya } from "../utils/askQuestion.js";
 import { history } from "./cart.js";
 
-const riwayatPesanan = async () => {
+const riwayatPesanan = async ()=>{
   console.clear();
 
   console.log("|=======================================|");

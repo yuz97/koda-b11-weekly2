@@ -3,7 +3,7 @@ import { tanya } from "../utils/askQuestion.js";
 export const cart = [];
 export const history = [];
 
-const checkKeranjang = async () => {
+const checkKeranjang = async ()=>{
   console.clear();
   console.log("|=================================================|");
   console.log("|" + "          KERANJANG".padEnd(49) + "|");
@@ -49,7 +49,7 @@ const checkKeranjang = async () => {
   if (pilihan === "ya" || pilihan === "y") {
     history.push({
       tanggal: new Date().toLocaleString("id-ID"),
-      items: [...cart],
+      items: [ ...cart ],
       totalHarga,
     });
 
