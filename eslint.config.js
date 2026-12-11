@@ -9,11 +9,10 @@ export default defineConfig([
     extends: ["js/recommended"],
     languageOptions: { globals: globals.node },
     rules: {
-      "array-bracket-spacing": ["off", "always"],
-      "array-element-newline": ["error", "never"],
+      "array-bracket-spacing": ["error", "always"],
+      "array-element-newline": ["error", "always"],
       "arrow-parens": ["error", "always"],
       "arrow-spacing": ["error", { before: false, after: false }],
-      "block-spacing": ["error", "never"],
     },
   },
 ]);
