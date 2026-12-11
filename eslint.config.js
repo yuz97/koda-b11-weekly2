@@ -4,15 +4,19 @@ import { defineConfig } from "eslint/config";
 
 export default defineConfig([
   {
-    files: ["**/*.{js,mjs,cjs}"],
+    files: [ "**/*.{js,mjs,cjs}" ],
     plugins: { js },
-    extends: ["js/recommended"],
+    extends: [ "js/recommended" ],
     languageOptions: { globals: globals.node },
     rules: {
-      "array-bracket-spacing": ["error", "always"],
-      "array-element-newline": ["error", "always"],
-      "arrow-parens": ["error", "always"],
-      "arrow-spacing": ["error", { before: false, after: false }],
+      "array-bracket-spacing": [ "error",
+"always" ],
+      "array-element-newline": [ "error",
+"always" ],
+      "arrow-parens": [ "error",
+"always" ],
+      "arrow-spacing": [ "error",
+{ before: false, after: false } ],
     },
   },
 ]);
